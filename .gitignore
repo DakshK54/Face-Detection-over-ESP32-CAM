@@ -1,0 +1,7 @@
+.venv/
+/dataset/
+/__pycache__/
+agents.md
+GEMINI.md
+.DS_Store
+*.py[cod]
